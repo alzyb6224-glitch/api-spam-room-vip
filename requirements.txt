@@ -1,0 +1,9 @@
+requests
+PyJWT
+urllib3
+python-dotenv
+Flask
+flask-cors
+protobuf
+protobuf-decoder
+pycryptodome
